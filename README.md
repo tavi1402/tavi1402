@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Tavishi </h1>
 <h3 align="center">A Passionate Data Scientist</h3>
 
-<p>I Have completed Data Science and Machine Learning Bootcamp by <a href="https://jovian.com/tavishi-1402">Ineuron</a></p>
+<p>I Have completed Data Science and Machine Learning Bootcamp by <a href=Publicis sapient /tavishi-1402">Ineuron</a></p>
 <p>
-Skills: Python Programming, Statistics, Data Analysis & Visualization, Machine Learning, Deep Learning, Time Serise, NLP SQL & Analytics
+
 
 
 
