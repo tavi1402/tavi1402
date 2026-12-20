@@ -22,7 +22,7 @@
 
 - 🌱 I’m currently learning **Genrative AI**
 
-- 👨‍💻 All of my projects are available at [Jovian](http://jovian.ai/tavishi-1402)
+- 👨‍💻 All of my projects are available at
 
 - 📝 I regularly write articles on [Medium](http://medium.com/@tavishi)
 
