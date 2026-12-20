@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tavishi </h1>
 <h3 align="center">A Passionate Data Scientist</h3>
 
-<p>I Have completed Data Science and Machine Learning Bootcamp by <a href=Publicis sapient /tavishi-1402">Ineuron</a></p>
+<p>I am working  <a href=Publicis sapient /tavishi-1402"></a></p>
 <p>
 
 
